@@ -48,45 +48,13 @@ F:\my-ai-skills
     └── [备] pc-clear                    (common)      # 本机清理与性能优化
 ```
 
-## 主路径 A：自己从 0 出原型
+## 怎么串起来用（从 0 到 1 · 6 步）
 
-> 每次只 `@` 一个；做完确认后再下一个。
+> 每步只 `@` 一个；做完确认后再下一步。
 
-1. `@brainstorming` — 目标聊清楚  
-2. `@product-spec-builder` — 写成 `Product-Spec.md`  
-3. `@ui-ux-pro-max` — 定风格 / 配色 / UX 规范  
-4. `@web-design-engineer` — 出 HTML 原型  
-5. `@dev-planner` — 写成 `DEV-PLAN.md`  
-6. `@dev-expert` — 实现项目  
-7. `@code-review` → `@git-commit`  
-8. （要上线）`@release-builder`  
-
-## 主路径 B：产品已给原型图（浏览器看图认图 → 再往后）
-
-> 适用：Figma / 蓝湖 / 在线原型链接，或本地原型图要对照认页。  
-> **跳过**自己用 `web-design-engineer` 重做原型（除非要另做可点高保真）。
-
-1. `@brainstorming` — 对照原型把目标、范围聊清楚  
-2. `@agent-browser` — 浏览器打开原型：**看图 / 翻页 / 点击 / 截图**，认清有哪些页、模块、状态  
-3. `@ui-ux-pro-max` — 按 UX 规范审一遍（对比、触控、布局、无障碍等），记下要落地的约束  
-4. `@product-spec-builder` — 把「认图结果 + 需求」写成 `Product-Spec.md`（页面清单、字段、交互、验收）  
-5. `@dev-planner` — 按 Spec + 原型结构出 `DEV-PLAN.md`  
-6. `@dev-expert` — 对照原型图实现项目  
-7. `@agent-browser` —（可选）实现后再点一遍做回归验收  
-8. `@code-review` → `@git-commit`  
-9. （要上线）`@release-builder`  
-
-**认图时请提供：** 原型链接，或把图片放进项目并告知路径；说明关键流程（如：登录 → 列表 → 详情）。
-
-## 备用怎么插
-
-| 场景 | 用哪个备 |
-|------|----------|
-| 要 PRD 并提 GitHub Issue | Spec 前后加 `@write-a-prd` |
-| 路径 A 里 HTML 要更强辨识度 | 改用 `@frontend-design` |
-| 风格口头说不清 | 加 `@design-brief-builder` |
-| 要 Figma 类设计稿产出（不是认已有图） | `@design-maker` |
-| 计划要拆到测试级小步 | 加/改用 `@superpowers-writing-plans` |
-| 必须严格按 DEV-PLAN 分 Phase 推进 | 实现改用 `@dev-builder`，卡住再 `@dev-expert` |
-| 纯报错排查 | `@bug-fixer` |
-| 新建本仓库风格的 Skill | `@skill-builder` |
+1. **梳理需求** — `@brainstorming` → `@product-spec-builder`  
+2. **需求转高保真原型** — `@ui-ux-pro-max` → `@web-design-engineer`（产品已给原型：改用 `@agent-browser` 看图认页，可再 `@ui-ux-pro-max` 审图）  
+3. **原型出技术方案** — `@dev-planner`（按 Spec + 原型写出 `DEV-PLAN.md`）  
+4. **按方案开发** — `@dev-expert`（卡住可继续用它排障；要严格按 Phase 可用 `@dev-builder`）  
+5. **验收与提交** — `@agent-browser`（点一遍对照原型）→ `@code-review` → `@git-commit`  
+6. **发布上线** — `@release-builder`  
